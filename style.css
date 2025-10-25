@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(b842cfec-81ea-4fd2-b78b-5385780863e4.jpg);
+    background-size: cover;
+    
+}
+
+.image{
+    position: relative;
+    height: 90%;
+    width: 85%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 50%;
+    background-image: url(b842cfec-81ea-4fd2-b78b-5385780863e4.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: end;
+    color: white;
+}
+.item1,
+.item2 {
+  position: relative;
+  overflow: hidden;
+  border: 0.1rem solid white;
+  border-top: none;
+  border-left: none;
+  transition: transform 0.5s ease;
+  z-index: 0; 
+}
+
+
+#one ,#two{
+    border-right: none;
+}
+#first{
+    padding-right: 6rem;
+}
+
+.item1 {
+  padding: 16rem 0.5rem 0 0;
+}
+
+#first i{
+    position: absolute;
+   font-size: 1.5rem;
+   bottom: .2rem;
+   left: 9rem;
+}
+
+.item2 {
+  padding: 1rem 2rem 0 0;
+}
+
+
+.item1::before,
+.item2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(0px);
+  background: rgba(255, 255, 255, 0);
+  transition: all 0.4s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+
+.item1::before{
+display: flex;
+  justify-content:flex-end;
+  align-items: flex-end;
+  padding-bottom: .5rem;
+  padding-right: 0.5rem;
+}
+
+
+.item2::before{
+    display: flex;
+  justify-content:flex-end;
+  align-items: flex-start;
+  padding-top: .8rem;
+  padding-right: 1.8rem;
+}
+
+.item1,#first::before{
+  display: flex;
+  justify-content:flex-start;
+  align-items: flex-end;
+}
+
+
+.item1:hover::before,
+.item2:hover::before {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.15);
+
+}
+
+.item1 > *,
+.item2 > * {
+  position: relative;
+  z-index: 2;
+}
+
+.nav{
+    width: 100%;
+    height: 10%;
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background: transparent;
+    z-index: 10;
+
+}
+.nav .one i{
+    font-size: 2.5rem;
+}
+
+.nav .two i{
+    padding-left: 2rem;
+    font-size: 1.5rem;
+}
+
+.smile{
+    position: absolute;
+    bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    
+}
+
+.smile .a{
+    font-size: 5rem;
+    font-weight: 100;
+}
+
+.smile .b{
+    width: 24rem;
+    text-align: start;
+}
+
+
+.item1:nth-child(2)::before { content: "Join the Community"; }
+.item1:nth-child(3)::before { content: "02"; }
+.item1:nth-child(4)::before { content: "03"; }
+.item1:nth-child(5)::before { content: "04"; }
+
+
+.item2:nth-child(7)::before { content: "For Everyday"; }
+.item2:nth-child(8)::before { content: "For Active"; }
+.item2:nth-child(9)::before { content: "For Date Night"; }
+
